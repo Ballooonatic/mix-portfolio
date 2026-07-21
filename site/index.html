@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>balloonatic — mixes</title>
+    <meta name="description" content="Before and after mixing showcase by balloonatic. Flip between raw and mixed versions in real time." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="balloonatic — mixes" />
+    <meta property="og:description" content="Before and after mixing showcase by balloonatic. Flip between raw and mixed versions in real time." />
+    <meta property="og:url" content="https://balloonatic.pages.dev/" />
+    <meta property="og:image" content="https://balloonatic.pages.dev/img/hero.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="balloonatic — mixes" />
+    <meta name="twitter:description" content="Before and after mixing showcase by balloonatic. Flip between raw and mixed versions in real time." />
+    <meta name="twitter:image" content="https://balloonatic.pages.dev/img/hero.jpg" />
+    <link rel="icon" type="image/svg+xml" href="/img/balloon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header class="hero">
+        <div class="hero-media">
+          <img class="hero-photo" src="/img/hero.jpg" alt="balloonatic making music" />
+          <div class="hero-shade"></div>
+        </div>
+        <div class="hero-content">
+          <div class="brand">
+            <img class="brand-logo" src="/img/balloon.svg" alt="" width="44" height="44" />
+            <span class="brand-name">balloonatic</span>
+          </div>
+          <h1>raw <span class="arrow">&rarr;</span> mixed</h1>
+          <p class="tagline">
+            A mixing practice log. Hit play, then flip the switch to hear
+            the untouched recording against my mix : ) Use headphones! 🎧
+            or nice speakers! 🔊
+          </p>
+          <a class="hero-cta" href="#songs">Listen &darr;</a>
+        </div>
+      </header>
+
+      <main id="songs" class="songs"></main>
+
+      <footer class="footer">
+        <div class="footer-brand">
+          <img src="/img/balloon.svg" alt="" width="28" height="28" />
+          <span>mixed with love by balloonatic</span>
+        </div>
+        <p class="footer-credit">
+          Multitracks from
+          <a href="https://www.cambridge-mt.com/ms/mtk/" target="_blank" rel="noopener noreferrer">Cambridge Music Technology</a>'s
+          free Mixing Secrets library &mdash; thank you to Mike Senior and every artist who shared their stems.
+        </p>
+      </footer>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

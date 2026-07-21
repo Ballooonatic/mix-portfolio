@@ -1,0 +1,11 @@
+.DS_Store
+node_modules/
+site/dist/
+
+# Original WAVs and photos are large; keep them out of git.
+mix practice/
+photos/
+
+# Generated media (rebuild with `npm run media` in site/)
+site/public/audio/
+site/public/img/hero.jpg
