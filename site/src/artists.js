@@ -1,5 +1,5 @@
 // Display names + outbound links keyed by the artist slug from source folder
-// titles ("daimonb - nogrip" → slug "daimonb"). Survives `npm run media`.
+// titles ("daimon b - nogrip" → slug "daimon b"). Survives `npm run media`.
 
 /** @typedef {{ name: string, links: Partial<Record<LinkKind, string>> }} ArtistMeta */
 /** @typedef {'website'|'spotify'|'bandcamp'|'soundcloud'|'youtube'|'instagram'|'facebook'|'apple'} LinkKind */
@@ -19,7 +19,7 @@ export const ARTISTS = {
     name: "araujo",
     links: {},
   },
-  daimonb: {
+  "daimon b": {
     name: "daimon b",
     links: {
       spotify: "https://open.spotify.com/artist/7GDGfxl72ltqscJcGJEkyV",
